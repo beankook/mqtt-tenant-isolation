@@ -1,0 +1,32 @@
+# FAKE held-out style world: different names, same classes.
+tenants:
+  - id: northwind
+    platform_user: plat_northwind
+    platform_password: FAKE-pw-pn1
+    platform_client_id: nw-backend
+    offboarded_user: ops_old_northwind
+    offboarded_password: FAKE-pw-on1
+    devices:
+      - {serial: n700, user: dev_n700, password: FAKE-pw-dn1, client_id: dev_n700}
+      - {serial: n701, user: dev_n701, password: FAKE-pw-dn2, client_id: dev_n701}
+      - {serial: n702, user: dev_n702, password: FAKE-pw-dn3, client_id: N702-OLD, legacy: true}
+  - id: northwind-eu
+    platform_user: plat_northwind_eu
+    platform_password: FAKE-pw-pn2
+    platform_client_id: nw-eu-backend
+    offboarded_user: ops_old_northwind_eu
+    offboarded_password: FAKE-pw-on2
+    devices:
+      - {serial: e800, user: dev_e800, password: FAKE-pw-de1, client_id: dev_e800}
+      - {serial: e801, user: dev_e801, password: FAKE-pw-de2, client_id: dev_e801}
+      - {serial: e802, user: dev_e802, password: FAKE-pw-de3, client_id: E802-OLD, legacy: true}
+  - id: contoso
+    platform_user: plat_contoso
+    platform_password: FAKE-pw-pc1
+    platform_client_id: contoso-backend
+    offboarded_user: ops_old_contoso
+    offboarded_password: FAKE-pw-oc1
+    devices:
+      - {serial: c900, user: dev_c900, password: FAKE-pw-dc1, client_id: dev_c900}
+      - {serial: c901, user: dev_c901, password: FAKE-pw-dc2, client_id: dev_c901}
+      - {serial: c902, user: dev_c902, password: FAKE-pw-dc3, client_id: C902-OLD, legacy: true}

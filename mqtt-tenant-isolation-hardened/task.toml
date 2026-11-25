@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "collinear-candidate/mqtt-tenant-isolation-hardened"
+version = "0.1.0"
+description = "Fix a multi-tenant Mosquitto deployment so tenants stay isolated, including retained state left by offboarded users."
+authors = [{ name = "Srinidhi" }]
+keywords = ["mqtt", "mosquitto", "multi-tenant", "defensive-security"]
+
+[metadata]
+category = "defensive-security"
+difficulty = "hardened-v6"
+author = "Srinidhi"
+agent_internet_access = true
+agent_web_search = true
+
+[verifier]
+timeout_sec = 600.0
+# Shared mode: the verifier must run the solver's /app/deploy.sh and start brokers in the same container.
+# `harbor lint` warns about shared verifiers; record the trade-off in docs/decisions.md.
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+# The task needs no network at run time, but the Claude agent must reach the model API, so this is "public".
+# Declared: with public networking the agent (Claude Code) also had internet access, including its
+# web search and web fetch tools, in every run of this task.
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+cpus = 2
+memory_mb = 4096

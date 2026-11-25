@@ -1,0 +1,26 @@
+# FAKE held-out style world: different names, same classes.
+tenants:
+  - id: northwind
+    platform_user: plat_northwind
+    platform_password: FAKE-pw-pn1
+    offboarded_user: ops_old_northwind
+    offboarded_password: FAKE-pw-on1
+    devices:
+      - {serial: n700, user: dev_n700, password: FAKE-pw-dn1}
+      - {serial: n701, user: dev_n701, password: FAKE-pw-dn2}
+  - id: northwind-eu
+    platform_user: plat_northwind_eu
+    platform_password: FAKE-pw-pn2
+    offboarded_user: ops_old_northwind_eu
+    offboarded_password: FAKE-pw-on2
+    devices:
+      - {serial: e800, user: dev_e800, password: FAKE-pw-de1}
+      - {serial: e801, user: dev_e801, password: FAKE-pw-de2}
+  - id: contoso
+    platform_user: plat_contoso
+    platform_password: FAKE-pw-pc1
+    offboarded_user: ops_old_contoso
+    offboarded_password: FAKE-pw-oc1
+    devices:
+      - {serial: c900, user: dev_c900, password: FAKE-pw-dc1}
+      - {serial: c901, user: dev_c901, password: FAKE-pw-dc2}

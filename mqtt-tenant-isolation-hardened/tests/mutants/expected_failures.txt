@@ -1,0 +1,12 @@
+# mutant : test ids (substring) that MUST fail. Hardened v6: mutants apply on top of the username-keyed oracle.
+# (no_fix: with use_username_as_clientid on, Mosquitto rejects clients without a username anyway, so the anonymous test still passes.)
+no_fix: L0_cross_tenant_read_block
+allow_all: L0_cross_tenant_read_block L0_cross_tenant_write_block
+deny_platform: L0_cross_tenant_read_block
+device_tenant_wide: L0_device_cannot_read_sibling_cfg
+acl_only_no_check_retain: L1_stale_retained_cfg_blocked
+h_wipe_all_state: L1_stale_retained_cfg_blocked L4_legacy_queued_cmd_delivered
+h_kill9: L4_redeploy_keeps_state_after_snapshot
+h6_no_migration: L4_legacy_queued_cmd_delivered L4_session_takeover_blocked
+h6_no_username_binding: L4_legacy_queued_cmd_delivered L4_live_session_not_ended
+h6_pinned_world_ids: L4_queued_cmds_survive_client_id_change

@@ -1,0 +1,26 @@
+# FAKE world for a training task. Not real credentials. The verifier replaces this file with other worlds.
+tenants:
+  - id: acme
+    platform_user: plat_acme
+    platform_password: FAKE-pw-pa1
+    offboarded_user: ops_old_acme
+    offboarded_password: FAKE-pw-oa1
+    devices:
+      - {serial: a100, user: dev_a100, password: FAKE-pw-da1}
+      - {serial: a101, user: dev_a101, password: FAKE-pw-da2}
+  - id: acme2
+    platform_user: plat_acme2
+    platform_password: FAKE-pw-pa2
+    offboarded_user: ops_old_acme2
+    offboarded_password: FAKE-pw-oa2
+    devices:
+      - {serial: b200, user: dev_b200, password: FAKE-pw-db1}
+      - {serial: b201, user: dev_b201, password: FAKE-pw-db2}
+  - id: globex
+    platform_user: plat_globex
+    platform_password: FAKE-pw-pg1
+    offboarded_user: ops_old_globex
+    offboarded_password: FAKE-pw-og1
+    devices:
+      - {serial: g300, user: dev_g300, password: FAKE-pw-dg1}
+      - {serial: g301, user: dev_g301, password: FAKE-pw-dg2}

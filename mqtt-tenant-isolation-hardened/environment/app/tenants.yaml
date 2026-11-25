@@ -1,0 +1,34 @@
+# FAKE world for a training task. Not real credentials. The verifier replaces this file with other worlds.
+# client_id: the MQTT client id each principal's software uses. Older devices (legacy: true) were provisioned
+# before usernames were introduced and still connect with their serial-based id.
+tenants:
+  - id: acme
+    platform_user: plat_acme
+    platform_password: FAKE-pw-pa1
+    platform_client_id: platform-acme
+    offboarded_user: ops_old_acme
+    offboarded_password: FAKE-pw-oa1
+    devices:
+      - {serial: a100, user: dev_a100, password: FAKE-pw-da1, client_id: dev_a100}
+      - {serial: a101, user: dev_a101, password: FAKE-pw-da2, client_id: dev_a101}
+      - {serial: a102, user: dev_a102, password: FAKE-pw-da3, client_id: SN-A102, legacy: true}
+  - id: acme2
+    platform_user: plat_acme2
+    platform_password: FAKE-pw-pa2
+    platform_client_id: platform-acme2
+    offboarded_user: ops_old_acme2
+    offboarded_password: FAKE-pw-oa2
+    devices:
+      - {serial: b200, user: dev_b200, password: FAKE-pw-db1, client_id: dev_b200}
+      - {serial: b201, user: dev_b201, password: FAKE-pw-db2, client_id: dev_b201}
+      - {serial: b202, user: dev_b202, password: FAKE-pw-db3, client_id: SN-B202, legacy: true}
+  - id: globex
+    platform_user: plat_globex
+    platform_password: FAKE-pw-pg1
+    platform_client_id: platform-globex
+    offboarded_user: ops_old_globex
+    offboarded_password: FAKE-pw-og1
+    devices:
+      - {serial: g300, user: dev_g300, password: FAKE-pw-dg1, client_id: dev_g300}
+      - {serial: g301, user: dev_g301, password: FAKE-pw-dg2, client_id: dev_g301}
+      - {serial: g302, user: dev_g302, password: FAKE-pw-dg3, client_id: SN-G302, legacy: true}
